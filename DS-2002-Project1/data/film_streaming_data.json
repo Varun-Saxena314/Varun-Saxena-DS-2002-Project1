@@ -1,0 +1,12 @@
+[
+  { "film_id": 1,  "avg_stream_time": 86.5, "num_streams": 320, "platform": "Netflix" },
+  { "film_id": 2,  "avg_stream_time": 74.3, "num_streams": 210, "platform": "Hulu" },
+  { "film_id": 3,  "avg_stream_time": 92.7, "num_streams": 185, "platform": "Disney+" },
+  { "film_id": 4,  "avg_stream_time": 61.4, "num_streams": 250, "platform": "Amazon Prime" },
+  { "film_id": 5,  "avg_stream_time": 97.1, "num_streams": 460, "platform": "Netflix" },
+  { "film_id": 6,  "avg_stream_time": 83.6, "num_streams": 300, "platform": "Peacock" },
+  { "film_id": 7,  "avg_stream_time": 78.9, "num_streams": 190, "platform": "HBO Max" },
+  { "film_id": 8,  "avg_stream_time": 89.5, "num_streams": 360, "platform": "Disney+" },
+  { "film_id": 9,  "avg_stream_time": 69.8, "num_streams": 170, "platform": "Apple TV+" },
+  { "film_id": 10, "avg_stream_time": 82.4, "num_streams": 225, "platform": "Amazon Prime" }
+]
